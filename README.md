@@ -32,6 +32,8 @@ You can modify it in `.github/workflows/run.yml`
 - [ ] Update instructions for fork users about how to use github pages.
 
 # Content
+[2026-12-30](data/2026-12-30.md)
+
 [2026-12-29](data/2026-12-29.md)
 
 [2026-12-27](data/2026-12-27.md)
